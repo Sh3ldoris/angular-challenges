@@ -41,7 +41,10 @@ export class PressableDirective {
         ),
         take(1),
       )
-      .subscribe(() => this.actionOnPress.emit());
+      .subscribe(() => {
+        this.actionOnPress.emit();
+        this.currentProgressPercentage.emit(0);
+      });
   }
 
   stopCountDown(): void {
