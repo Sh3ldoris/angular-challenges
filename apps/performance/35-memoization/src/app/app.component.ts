@@ -15,7 +15,10 @@ import { PersonListComponent } from './person-list.component';
     </button>
 
     @if (loadList) {
-      <app-person-list class="max-w-2xl" [persons]="persons" title="Persons" />
+      <app-person-list
+        class="max-w-2xl"
+        [persons]="persons"
+        [title]="'Persons'" />
     }
   `,
 })
